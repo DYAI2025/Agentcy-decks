@@ -1,0 +1,17 @@
+{
+  "name": "virtual-service-agency",
+  "version": "1.0.0",
+  "description": "Virtual Service Agency - AI-Powered Business Services",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "nodemailer": "^6.9.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
